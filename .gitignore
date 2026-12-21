@@ -1,0 +1,20 @@
+# Игнорируем всё по умолчанию
+*
+
+# Разрешаем только нужные файлы и папки
+!.gitignore
+!README.md
+!lissajous_research.py
+!requirements.txt
+!Фигуры_Лиссажу_Проект.pptx
+
+!media/
+!media/**
+
+!scripts/
+!scripts/**
+
+# Служебные файлы Python и Office внутри разрешённых папок
+**/__pycache__/
+**/*.pyc
+**/~$*

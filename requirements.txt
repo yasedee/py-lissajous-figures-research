@@ -1,0 +1,5 @@
+numpy
+matplotlib
+pillow
+python-pptx
+python-docx
