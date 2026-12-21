@@ -4,7 +4,6 @@
 # Разрешаем только нужные файлы и папки
 !.gitignore
 !README.md
-!lissajous_research.py
 !requirements.txt
 !Фигуры_Лиссажу_Проект.pptx
 
